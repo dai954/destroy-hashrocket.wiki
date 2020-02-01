@@ -1,0 +1,1 @@
+![demo](https://raw.github.com/wiki/dai954/destroy-hashrocket/images/destroy_hashrocket_demo.gif)
